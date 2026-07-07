@@ -1,0 +1,184 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background-color: rgba(184, 179, 189, 0.308);
+}
+
+.pricing{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+}
+
+.pricing-header{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.pricing-header h1{
+    font-size:48px;
+    font-weight:700;
+    color:#222;
+}
+
+.pricing-header p{
+    margin-top:15px;
+    color:#777;
+    line-height:28px;
+    font-size:17px;
+}
+
+.switch{
+    width:420px;
+    height:58px;
+    margin:35px auto 0;
+    background:#fff;
+    border-radius:40px;
+    display:flex;
+    padding:5px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.switch button{
+    flex:1;
+    border:none;
+    background:transparent;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.switch .active{
+    background:#6d8cff;
+    color:#fff;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:340px;
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    display:flex;
+    flex-direction:column;
+}
+
+.custom{
+   background: linear-gradient(rgba(170, 73, 214, 0.404), rgb(227, 227, 235));
+}
+
+.badge{
+    display:inline-block;
+    width:max-content;
+    padding:10px 20px;
+    border-radius:30px;
+    background:#7b8cff;
+    color:#fff;
+    font-size:14px;
+    margin-bottom:25px;
+}
+.custom .badge{
+    background-color: #fff;
+    color: #0b0b11;
+    font-weight: bold;
+}
+
+.description{
+    color:#777;
+    line-height:26px;
+    margin-bottom:30px;
+}
+
+.card h2{
+    font-size:52px;
+    color:#222;
+    margin-bottom:25px;
+}
+
+.card h2 span{
+    font-size:18px;
+    color:#888;
+}
+
+.custom h2{
+    font-size:48px;
+}
+
+.card ul{
+    list-style:none;
+    margin-bottom:35px;
+}
+
+.card ul li{
+    margin:18px 0;
+    color:#555;
+    position:relative;
+    padding-left:28px;
+}
+
+.card ul li::before{
+    content:"✔";
+    position:absolute;
+    left:0;
+    color:#6d8cff;
+    font-weight:bold;
+}
+
+.btn{
+    margin-top:auto;
+    height:52px;
+    border:none;
+    border-radius:10px;
+    background:#6d8cff;
+    color:#fff;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#5578ff;
+}
+
+.dark{
+    background:#0b0b11;
+}
+
+.dark:hover{
+    background:#222843;
+}
+
+@media(max-width:1100px){
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.pricing-header h1{
+    font-size:38px;
+}
+
+.switch{
+    width:100%;
+    max-width:400px;
+}
+
+.card{
+    width:100%;
+    max-width:420px;
+}
+
+}
